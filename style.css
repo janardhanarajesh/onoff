@@ -1,0 +1,9 @@
+#form{
+	height: 150px;
+	width: 300px;
+	background-color: white;
+	box-shadow: 1px 1px 3px black;
+}
+#form>form>input{
+	text-align: center;
+}
